@@ -1,3 +1,4 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,18 +24,18 @@
         <tbody>
             <tr>
                 <td class="bandeira">
-                    <img src="./imgs/brasil/bandeira.png" alt="" >
+                    <img src="{% static 'imgs/brasil/bandeira.png' %}" alt="brasil" >
                 </td>
                 <td class="time">
-                    <a href="brasil.html">brasil</a>
+                    <a href="{% url 'brasil' %}">brasil</a>
                 </td>
             </tr>
             <tr>
                 <td class="bandeira">
-                    <img src="./imgs/marrocos/bandeira.png" alt="" >
+                    <img src="{% static 'imgs/marrocos/bandeira.png' %}" alt="marrocos" >
                 </td>
                 <td class="time">
-                    <a href="marrocos.html">marrocos</a>
+                    <a href="{% url 'marrocos' %}">marrocos</a>
                 </td>
             </tr>
             <tr>
